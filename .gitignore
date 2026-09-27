@@ -3,7 +3,6 @@
 /public/storage
 /storage/*.key
 /vendor
-.env
 .env.backup
 .phpunit.result.cache
 docker-compose.override.yml
@@ -12,7 +11,6 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 /.idea
-/.vscode
 /config/DB.js
 *.zip
 uploads/*
@@ -24,3 +22,4 @@ uploads/*
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
